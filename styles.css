@@ -1,0 +1,58 @@
+*{
+    font-family: Arial;
+    margin: 0;
+    padding: 10px;
+}
+
+
+
+nav{
+    background-color: #333;
+    color: white;
+    width: 250px;
+    height:100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+nav ul ul {
+            display: none;
+            position: absolute;
+            top: 0;
+            left: 100%; 
+            width: 250px;
+            background-color: #444;
+           
+        }
+
+        nav ul ul li {
+            padding: 10px;
+            text-align: left;
+            border-bottom: 1px solid #666;
+        }
+
+        nav ul ul li:hover {
+            background-color: #666;
+        }
+
+        nav > ul > li:hover > ul {
+            display: block;
+        }
+nav a{
+    color: white;
+    text-decoration: none;
+}
+
+main{
+    padding: 20px;
+    margin-left:250px;
+}
+
+
+.states-list {
+    display: none;
+}
+
+.states-list.show {
+    display: block; 
+}
